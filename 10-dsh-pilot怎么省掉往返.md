@@ -1,5 +1,7 @@
 # dsh-pilot 怎么省掉往返：拆解笔记
 
+> 来源：**读来的**（2026-11-27 拆源码 + README；三样抄进 win32 后各自实测过，但「它的原版跑起来什么样」没跑过）
+
 ## 是什么
 `@momasiku/dsh-pilot` 0.7.7（MIT，单文件 `lib/index.js` 2023 行）给 DSH 装眼睛和手，三个工具：`screen_view`（截图带坐标契约）、`desktop_control`（单步动作）、`desktop_sequence`（一次调用跑整批动作）。它自己把卖点写在 description 里：**「that difference, not the click speed, is what makes desktop work feel quick」**——快不是因为点得快，是因为一次调用能干多件事。
 
